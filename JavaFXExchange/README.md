@@ -2,7 +2,7 @@
 
 輸入外幣金額和匯率，按「換算」就會顯示換算後的新台幣。
 
-![執行畫面](screenshot.png)
+![執行畫面](<img width="341" height="350" alt="螢幕擷取畫面 2026-12-12 203842" src="https://github.com/user-attachments/assets/2304f8d5-7cfe-4dba-bc3e-71518b970e37" />)
 
 ## 程式檔案
 
